@@ -59,12 +59,4 @@ cd PortafolioWEB
 ```
 
 Si usas VS Code, también puedes abrirlo con la extensión **Live Server** para que se recargue solo cada vez que guardas.
-
-## Contacto
-
-- Instagram: [@javierabe.g](https://www.instagram.com/javierabe.g)
-- Correo: [javiera.espinoza@uniacc.edu](mailto:javiera.espinoza@uniacc.edu)
-
----
-
 © 2026 Javiera Espinoza Gac. Todos los diseños, ilustraciones e imágenes son de su autoría y no se pueden usar sin permiso.
