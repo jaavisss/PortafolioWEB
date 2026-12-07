@@ -2,7 +2,7 @@
 
 Portafolio web de **Javiera Espinoza Gac**, estudiante de tercer año de Diseño Gráfico (especialidad Multimedia) en UNIACC. Reúne una selección de proyectos de identidad visual, diseño editorial, ilustración, tipografía y motion graphics desarrollados durante su formación.
 
-🔗 **Sitio en vivo:** _[agregar link de Vercel aquí]_
+🔗 **Sitio en vivo:** https://portafoliojavieraespinoza.vercel.app
 
 ---
 
