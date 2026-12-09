@@ -1098,7 +1098,7 @@
       }
 
       .destacado-figura figcaption {
-        font-size: 11px;
+        font-size: 12px;
       }
 
       .contacto {
@@ -1117,6 +1117,13 @@
 
       .contacto-burbuja {
         width: 130px;
+        left: auto;
+        right: -60px;
+        top: -35px;
+      }
+
+      .menu-boton {
+        padding: 10px 2px;
       }
 
       .contacto-datos {
@@ -1172,6 +1179,48 @@
 
     }
 
+    /* ==========================
+       AJUSTES PARA CELULAR
+    ========================== */
+
+    /* Evita que la burbuja de contacto genere scroll horizontal */
+    .contacto {
+      overflow-x: clip;
+    }
+
+    /* Permite copiar los datos de contacto */
+    .contacto-boton {
+      -webkit-user-select: text;
+      user-select: text;
+    }
+
+    /* En pantallas táctiles, los efectos hover no se quedan pegados */
+    @media (hover: none) {
+
+      .menu-boton:hover,
+      .menu-contacto:hover,
+      .herramienta:hover,
+      .proyecto:hover .proyecto-imagen img,
+      .contacto-burbuja:hover,
+      .contacto-boton:hover {
+        transform: none;
+      }
+
+      .burbuja-hola:hover {
+        transform: translateY(-50%);
+      }
+
+      .archivo-pieza:hover {
+        transform: none;
+        box-shadow: none;
+      }
+
+      .contacto-boton:hover {
+        background: var(--amarillo);
+      }
+
+    }
+
   </style>
 
 </head>
@@ -1219,7 +1268,7 @@
    aria-label="Contacto">
 
   <img
-    src="burbujas/burbuja 03.png"
+    src="burbujas/burbuja03.png"
     alt=""
     id="burbujaContacto"
     draggable="false">
@@ -1860,8 +1909,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const rutasBurbuja = [
 
-    "burbujas/burbuja 03.png",
     "burbujas/burbuja03.png",
+    "burbujas/burbuja 03.png",
     "burbujas/Burbuja 03.png",
     "burbujas/Burbuja03.png",
     "burbujas/burbuja 03.jpg",
@@ -2093,9 +2142,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const archivos = [
 
-    "Foto01.jpg",
+    "Foto01.png",
     "Foto02.jpg",
-    "Foto03.jpg",
+    "Foto03.png",
 
     // FUTURAS IMÁGENES:
 
