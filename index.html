@@ -1221,6 +1221,24 @@
 
     }
 
+    /* En celular, la burbuja "Holaaa!" va sobre la esquina
+       superior derecha de la foto para no taparla */
+    @media (max-width: 768px) {
+
+      .presentacion-imagen {
+        margin-top: 50px;
+      }
+
+      .burbuja-hola,
+      .burbuja-hola:hover {
+        width: 120px;
+        top: -55px;
+        right: -45px;
+        transform: none;
+      }
+
+    }
+
   </style>
 
 </head>
